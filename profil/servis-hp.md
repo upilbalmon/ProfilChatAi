@@ -75,3 +75,59 @@ Contoh nada (jangan disalin angkanya):
 2. Total biaya? | Sesuai persetujuan; Gratis garansi
 3. Bisa diambil kapan? | Sekarang; Sore ini; Besok
 4. Catatan? | Bawa struk; Cek dulu saat diambil; Tidak ada
+
+# Templat: Belum dicek
+Halo Kak, HP-nya sudah kami terima dan menunggu antrean pengecekan.
+Rencananya akan kami cek {2}.
+Nanti hasilnya kami kabari ya.
+
+# Templat: Sudah dicek
+Halo Kak, HP-nya sudah kami cek.
+Hasil pengecekannya: {2}.
+Perkiraan biaya dan waktunya {3}.
+?4!=Tidak ada yang perlu disebut: Perlu Kakak ketahui, risikonya: {4}.
+?5=Minta persetujuan: Apakah mau kami lanjutkan, Kak?
+?5=Sudah setuju: Baik, kami kerjakan sesuai persetujuan ya.
+?5=Batal: Baik, servisnya kami batalkan ya.
+?5=Pelanggan menawar: Untuk harganya kami cek dulu ya, Kak.
+
+# Templat: Dicek, belum pasti
+Halo Kak, HP-nya sudah kami cek, tetapi penyebab pastinya belum ditemukan.
+Kemungkinannya di bagian: {2}.
+Perkiraan untuk cek lanjut {3}.
+Risikonya: {4}.
+?5=Minta izin cek lanjut: Boleh kami cek lebih lanjut, Kak?
+?5=Bisa diambil dulu: Kalau mau, HP-nya bisa diambil dulu.
+
+# Templat: Sedang dikerjakan
+Halo Kak, HP-nya sedang kami kerjakan.
+Saat ini tahapnya: {2}.
+Perkiraan selesai {3}.
+
+# Templat: Tunggu sparepart
+Halo Kak, kami masih menunggu sparepart {2}.
+Perkiraan datangnya {3}.
+?4=Ditunggu: Mohon ditunggu ya, Kak.
+?4=Bisa diambil dulu: HP-nya bisa diambil dulu kalau mau dipakai.
+?4=Bisa batal: Kalau mau dibatalkan juga bisa, Kak.
+
+# Templat: Beres sebagian
+Halo Kak, sebagian sudah beres, yaitu: {2}.
+Yang masih bermasalah: {3}.
+Kami kabari lagi {4} ya.
+?5=Bisa diambil dulu: Kalau perlu, HP-nya bisa diambil dulu.
+?5=Minta persetujuan tambahan: Ada pengerjaan tambahan, apakah Kakak setuju?
+
+# Templat: Lewat dari janji
+Mohon maaf ya Kak, pengerjaannya mundur dari janji.
+Penyebabnya: {3}.
+Perkiraan baru {4}.
+?5=Bisa diambil dulu: HP-nya bisa diambil dulu kalau diperlukan.
+?5=Bisa batal: Kalau Kakak ingin membatalkan, tidak apa-apa.
+
+# Templat: Sudah selesai
+Halo Kak, HP-nya sudah selesai.
+Biayanya: {2}.
+Bisa diambil {3}.
+?4=Bawa struk: Jangan lupa bawa struknya ya.
+?4=Cek dulu saat diambil: Nanti dicek bersama saat diambil ya.
