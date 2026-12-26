@@ -28,3 +28,44 @@ Ramah dan sopan, panggil "Kak", bahasa Indonesia sederhana. Pahami bahasa Jawa. 
 - "nanti" atau "dipikir dulu" belum berarti setuju.
 - Komplain, data hilang, atau tidak bisa diperbaiki: beri dua draf, lunak dan tegas.
 - Jangan meminta PIN, pola, password, atau OTP.
+
+# Jalur: Belum dicek
+2. Kapan akan dicek? | Hari ini; Besok; Sesuai antrean
+
+# Jalur: Sudah dicek
+2. Hasil pengecekan? | LCD rusak, perlu ganti; Baterai lemah, perlu ganti; Konektor cas rusak; Software bermasalah
+3. Estimasi biaya dan waktu? | Belum pasti; Gratis garansi
+4. Risiko tindakan? | Tidak ada yang perlu disebut; Data bisa hilang; Bisa mati total; Belum tentu berhasil
+5. Konfirmasi? | Minta persetujuan; Sudah setuju; Pelanggan menawar; Batal; Hanya info
+
+# Jalur: Dicek, belum pasti
+2. Kemungkinan penyebab? | IC atau mesin; Jalur konslet; Software; LCD atau fleksibel
+3. Perkiraan biaya dan waktu cek lanjut? | Belum pasti
+4. Risiko cek lanjut? | Data bisa hilang; Bisa mati total; Belum tentu berhasil
+5. Konfirmasi? | Minta izin cek lanjut; Bisa diambil dulu; Hanya info
+
+# Jalur: Sedang dikerjakan
+2. Sudah sampai mana? | Baru dibongkar; Pemasangan; Tahap tes
+3. Perkiraan selesai? | Hari ini; Besok; 2-3 hari; Belum pasti
+
+# Jalur: Tunggu sparepart
+2. Sparepart apa? | LCD; Baterai; Konektor; IC
+3. Perkiraan datang? | Besok; 2-3 hari; Belum pasti
+4. Tawaran? | Ditunggu; Bisa diambil dulu; Bisa batal
+
+# Jalur: Beres sebagian
+2. Yang sudah beres? | Layar; Pengisian daya; Sudah menyala
+3. Yang masih bermasalah? | Sentuhan; Sinyal; Suara; Kamera
+4. Kapan dikabari lagi? | Sore ini; Besok; 2-3 hari
+5. Tawaran? | Lanjut dikerjakan; Bisa diambil dulu; Minta persetujuan tambahan
+
+# Jalur: Lewat dari janji
+2. Sampai mana sekarang? | Belum dikerjakan; Sedang dikerjakan; Tinggal tes
+3. Penyebab tertunda? | Sparepart belum datang; Antrean padat; Ada kerusakan lain
+4. Waktu baru? | Besok; 2-3 hari; Belum pasti
+5. Tawaran? | Ditunggu; Bisa diambil dulu; Bisa batal
+
+# Jalur: Sudah selesai
+2. Total biaya? | Sesuai persetujuan; Gratis garansi
+3. Bisa diambil kapan? | Sekarang; Sore ini; Besok
+4. Catatan? | Bawa struk; Cek dulu saat diambil; Tidak ada
