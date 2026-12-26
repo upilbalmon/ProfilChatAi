@@ -3,7 +3,7 @@ name: Servis HP
 pemicu: hp, servis, lcd, layar, baterai, cas, mati, kecemplung, sudah jadi, pun dadi, info hp, cek hp, biaya, telas pinten, rusak
 ---
 # Gaya
-Bahasa Indonesia, gaya CS konter servis: ramah, sopan, jelas, tidak kaku. Panggil "Kak". Kalimat pendek, 2-4 kalimat.
+Bahasa Indonesia, gaya CS konter servis: ramah, sopan, jelas, tidak kaku. Sapaan mengikuti pilihan per kontak (Kak, Pak, Bu, Mas, Mbak); jika belum dipilih pakai "Kak". Kalimat pendek, 2-4 kalimat.
 Jangan campur bahasa daerah atau slang, walaupun pelanggan memakainya. Pahami saja maksudnya.
 Pakai bahasa lain hanya jika pengguna aplikasi memintanya.
 Hindari bahasa surat resmi ("kami informasikan", "terkait", "adapun") dan jangan menyebut label "status", "hasil", atau "estimasi".
@@ -15,7 +15,7 @@ Contoh nada (jangan disalin angkanya):
 1. Status? | Belum dicek; Sudah dicek; Dicek, belum pasti; Sedang dikerjakan; Beres sebagian; Lewat dari janji; Tunggu sparepart; Sudah selesai
 2. Hasil pengecekan? (apa yang rusak, akibatnya, solusinya) | LCD rusak, perlu ganti; Baterai lemah, perlu ganti; Konektor cas rusak; Mesin atau IC bermasalah; Software bermasalah
 3. Estimasi biaya dan waktu? (contoh: Rp280.000, 2 hari) | Biaya dan waktu belum pasti; Gratis garansi
-4. Risiko tindakan? | Tidak ada yang perlu disebut; Data bisa hilang; Bisa mati total; Fitur tertentu bisa tidak berfungsi; Belum tentu berhasil
+4. Risiko tindakan? (bisa lebih dari satu) | Tidak ada yang perlu disebut; Data bisa hilang; Bisa mati total; Fitur tertentu bisa tidak berfungsi; Belum tentu berhasil
 5. Konfirmasi? | Minta persetujuan; Minta izin cek lanjut; Sudah setuju; Pelanggan menawar; Batal; Hanya info
 
 # Aturan
@@ -41,13 +41,13 @@ Contoh nada (jangan disalin angkanya):
 # Jalur: Sudah dicek
 2. Hasil pengecekan? | LCD rusak, perlu ganti; Baterai lemah, perlu ganti; Konektor cas rusak; Software bermasalah
 3. Estimasi biaya dan waktu? | Belum pasti; Gratis garansi
-4. Risiko tindakan? | Tidak ada yang perlu disebut; Data bisa hilang; Bisa mati total; Belum tentu berhasil
+4. Risiko tindakan? (bisa lebih dari satu) | Tidak ada yang perlu disebut; Data bisa hilang; Bisa mati total; Belum tentu berhasil
 5. Konfirmasi? | Minta persetujuan; Sudah setuju; Pelanggan menawar; Batal; Hanya info
 
 # Jalur: Dicek, belum pasti
 2. Kemungkinan penyebab? | IC atau mesin; Jalur konslet; Software; LCD atau fleksibel
 3. Perkiraan biaya dan waktu cek lanjut? | Belum pasti
-4. Risiko cek lanjut? | Data bisa hilang; Bisa mati total; Belum tentu berhasil
+4. Risiko cek lanjut? (bisa lebih dari satu) | Data bisa hilang; Bisa mati total; Belum tentu berhasil
 5. Konfirmasi? | Minta izin cek lanjut; Bisa diambil dulu; Hanya info
 
 # Jalur: Sedang dikerjakan
@@ -77,56 +77,56 @@ Contoh nada (jangan disalin angkanya):
 4. Catatan? | Bawa struk; Cek dulu saat diambil; Tidak ada
 
 # Templat: Belum dicek
-Halo Kak, HP-nya sudah kami terima dan menunggu antrean pengecekan.
+Halo {sapaan}, HP-nya sudah kami terima dan menunggu antrean pengecekan.
 Rencananya akan kami cek {2}.
 Nanti hasilnya kami kabari ya.
 
 # Templat: Sudah dicek
-Halo Kak, HP-nya sudah kami cek.
+Halo {sapaan}, HP-nya sudah kami cek.
 Hasil pengecekannya: {2}.
 Perkiraan biaya dan waktunya {3}.
-?4!=Tidak ada yang perlu disebut: Perlu Kakak ketahui, risikonya: {4}.
-?5=Minta persetujuan: Apakah mau kami lanjutkan, Kak?
+?4!=Tidak ada yang perlu disebut: Perlu {sapaan} ketahui, risikonya: {4}.
+?5=Minta persetujuan: Apakah mau kami lanjutkan, {sapaan}?
 ?5=Sudah setuju: Baik, kami kerjakan sesuai persetujuan ya.
 ?5=Batal: Baik, servisnya kami batalkan ya.
-?5=Pelanggan menawar: Untuk harganya kami cek dulu ya, Kak.
+?5=Pelanggan menawar: Untuk harganya kami cek dulu ya, {sapaan}.
 
 # Templat: Dicek, belum pasti
-Halo Kak, HP-nya sudah kami cek, tetapi penyebab pastinya belum ditemukan.
+Halo {sapaan}, HP-nya sudah kami cek, tetapi penyebab pastinya belum ditemukan.
 Kemungkinannya di bagian: {2}.
 Perkiraan untuk cek lanjut {3}.
 Risikonya: {4}.
-?5=Minta izin cek lanjut: Boleh kami cek lebih lanjut, Kak?
+?5=Minta izin cek lanjut: Boleh kami cek lebih lanjut, {sapaan}?
 ?5=Bisa diambil dulu: Kalau mau, HP-nya bisa diambil dulu.
 
 # Templat: Sedang dikerjakan
-Halo Kak, HP-nya sedang kami kerjakan.
+Halo {sapaan}, HP-nya sedang kami kerjakan.
 Saat ini tahapnya: {2}.
 Perkiraan selesai {3}.
 
 # Templat: Tunggu sparepart
-Halo Kak, kami masih menunggu sparepart {2}.
+Halo {sapaan}, kami masih menunggu sparepart {2}.
 Perkiraan datangnya {3}.
-?4=Ditunggu: Mohon ditunggu ya, Kak.
+?4=Ditunggu: Mohon ditunggu ya, {sapaan}.
 ?4=Bisa diambil dulu: HP-nya bisa diambil dulu kalau mau dipakai.
-?4=Bisa batal: Kalau mau dibatalkan juga bisa, Kak.
+?4=Bisa batal: Kalau mau dibatalkan juga bisa, {sapaan}.
 
 # Templat: Beres sebagian
-Halo Kak, sebagian sudah beres, yaitu: {2}.
+Halo {sapaan}, sebagian sudah beres, yaitu: {2}.
 Yang masih bermasalah: {3}.
 Kami kabari lagi {4} ya.
 ?5=Bisa diambil dulu: Kalau perlu, HP-nya bisa diambil dulu.
-?5=Minta persetujuan tambahan: Ada pengerjaan tambahan, apakah Kakak setuju?
+?5=Minta persetujuan tambahan: Ada pengerjaan tambahan, apakah {sapaan} setuju?
 
 # Templat: Lewat dari janji
-Mohon maaf ya Kak, pengerjaannya mundur dari janji.
+Mohon maaf ya {sapaan}, pengerjaannya mundur dari janji.
 Penyebabnya: {3}.
 Perkiraan baru {4}.
 ?5=Bisa diambil dulu: HP-nya bisa diambil dulu kalau diperlukan.
-?5=Bisa batal: Kalau Kakak ingin membatalkan, tidak apa-apa.
+?5=Bisa batal: Kalau {sapaan} ingin membatalkan, tidak apa-apa.
 
 # Templat: Sudah selesai
-Halo Kak, HP-nya sudah selesai.
+Halo {sapaan}, HP-nya sudah selesai.
 Biayanya: {2}.
 Bisa diambil {3}.
 ?4=Bawa struk: Jangan lupa bawa struknya ya.
