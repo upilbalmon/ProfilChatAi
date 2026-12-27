@@ -95,6 +95,7 @@ Untuk waktu pengerjaannya {4}.
 ?6=Sudah setuju: Baik, kami kerjakan sesuai persetujuan ya.
 ?6=Batal: Baik, servisnya kami batalkan ya.
 ?6=Pelanggan menawar: Untuk harganya kami cek dulu ya, {sapaan}.
+?6=Hanya info: Ini kami infokan dulu ya, {sapaan}.
 
 # Templat: Dicek, belum pasti
 Halo {sapaan}, HP-nya sudah kami cek, tetapi penyebab pastinya belum ditemukan.
@@ -104,6 +105,7 @@ Untuk waktu pengerjaannya {4}.
 Risikonya: {5}.
 ?6=Minta waktu penanganan lebih lanjut: Untuk itu kami minta tambahan waktu untuk penanganan lebih lanjut ya, {sapaan}. Jika keberatan, HP-nya bisa diambil dulu.
 ?6=Bisa diambil dulu: Kalau mau, HP-nya bisa diambil dulu.
+?6=Hanya info: Ini kami infokan dulu ya, {sapaan}. Perkembangannya kami kabari lagi.
 
 # Templat: Sedang dikerjakan
 Halo {sapaan}, HP-nya sedang kami kerjakan.
@@ -123,6 +125,7 @@ Yang masih bermasalah: {3}.
 Kami kabari lagi {4} ya.
 ?5=Bisa diambil dulu: Kalau perlu, HP-nya bisa diambil dulu.
 ?5=Minta persetujuan tambahan: Ada pengerjaan tambahan, apakah {sapaan} setuju?
+?5=Lanjut dikerjakan: Pengerjaannya kami lanjutkan ya, {sapaan}.
 
 # Templat: Lewat dari janji
 Mohon maaf ya {sapaan}, pengerjaannya mundur dari janji.
@@ -130,6 +133,7 @@ Penyebabnya: {3}.
 Perkiraan baru {4}.
 ?5=Bisa diambil dulu: HP-nya bisa diambil dulu kalau diperlukan.
 ?5=Bisa batal: Kalau {sapaan} ingin membatalkan, tidak apa-apa.
+?5=Ditunggu: Mohon berkenan ditunggu ya, {sapaan}.
 
 # Templat: Sudah selesai
 Halo {sapaan}, HP-nya sudah selesai.
@@ -137,3 +141,4 @@ Biayanya: {2}.
 Bisa diambil {3}.
 ?4=Bawa struk: Jangan lupa bawa struknya ya.
 ?4=Cek dulu saat diambil: Nanti dicek bersama saat diambil ya.
+?4=Tidak ada: Terima kasih ya, {sapaan}.
