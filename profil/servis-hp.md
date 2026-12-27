@@ -81,12 +81,12 @@ Contoh nada (jangan disalin angkanya):
 4. Catatan? | Bawa struk; Cek dulu saat diambil; Tidak ada
 
 # Templat: Belum dicek
-Halo {sapaan}, HP-nya sudah kami terima dan menunggu antrean pengecekan.
+{salam} {sapaan}, HP-nya sudah kami terima dan menunggu antrean pengecekan.
 Rencananya akan kami cek {2}.
 Nanti hasilnya kami kabari ya.
 
 # Templat: Sudah dicek
-Halo {sapaan}, HP-nya sudah kami cek.
+{salam} {sapaan}, HP-nya sudah kami cek.
 Hasil pengecekannya: {2}.
 Perkiraan biayanya {3}.
 Untuk waktu pengerjaannya {4}.
@@ -98,27 +98,29 @@ Untuk waktu pengerjaannya {4}.
 ?6=Hanya info: Ini kami infokan dulu ya, {sapaan}.
 
 # Templat: Dicek, belum pasti
-Halo {sapaan}, HP-nya sudah kami cek, tetapi penyebab pastinya belum ditemukan.
+{salam} {sapaan}, HP-nya sudah kami cek, tetapi penyebab pastinya belum ditemukan.
 Kemungkinannya di bagian: {2}.
 Perkiraan biayanya {3}.
 Untuk waktu pengerjaannya {4}.
 Risikonya: {5}.
-?6=Minta waktu penanganan lebih lanjut: Untuk itu kami minta tambahan waktu pengerjaannya. Atau jika keberatan, HP-nya bisa diambil dulu. Terima kasih.
+?6=Minta waktu penanganan lebih lanjut: Untuk itu kami minta tambahan waktu untuk penanganan lebih lanjut ya, {sapaan}. Jika keberatan, HP-nya bisa diambil dulu.
+?6=Bisa diambil dulu: Kalau mau, HP-nya bisa diambil dulu.
+?6=Hanya info: Ini kami infokan dulu ya, {sapaan}. Perkembangannya kami kabari lagi.
 
 # Templat: Sedang dikerjakan
-Halo {sapaan}, HP-nya sedang kami kerjakan.
+{salam} {sapaan}, HP-nya sedang kami kerjakan.
 Saat ini tahapnya: {2}.
 Perkiraan selesai {3}.
 
 # Templat: Tunggu sparepart
-Halo {sapaan}, kami masih menunggu sparepart {2}.
+{salam} {sapaan}, kami masih menunggu sparepart {2}.
 Perkiraan datangnya {3}.
 ?4=Ditunggu: Mohon ditunggu ya, {sapaan}.
 ?4=Bisa diambil dulu: HP-nya bisa diambil dulu kalau mau dipakai.
 ?4=Bisa batal: Kalau mau dibatalkan juga bisa, {sapaan}.
 
 # Templat: Beres sebagian
-Halo {sapaan}, sebagian sudah beres, yaitu: {2}.
+{salam} {sapaan}, sebagian sudah beres, yaitu: {2}.
 Yang masih bermasalah: {3}.
 Kami kabari lagi {4} ya.
 ?5=Bisa diambil dulu: Kalau perlu, HP-nya bisa diambil dulu.
@@ -134,7 +136,7 @@ Perkiraan baru {4}.
 ?5=Ditunggu: Mohon berkenan ditunggu ya, {sapaan}.
 
 # Templat: Sudah selesai
-Halo {sapaan}, HP-nya sudah selesai.
+{salam} {sapaan}, HP-nya sudah selesai.
 Biayanya: {2}.
 Bisa diambil {3}.
 ?4=Bawa struk: Jangan lupa bawa struknya ya.
