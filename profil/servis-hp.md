@@ -103,7 +103,7 @@ Kemungkinannya di bagian: {2}.
 Perkiraan biayanya {3}.
 Untuk waktu pengerjaannya {4}.
 Risikonya: {5}.
-?6=Minta waktu penanganan lebih lanjut: Untuk itu kami minta tambahan waktu pengerjaannya. Atau jika keberatan, HP-nya bisa diambil dulu. Terima Kasih.
+?6=Minta waktu penanganan lebih lanjut: Untuk itu kami minta tambahan waktu pengerjaannya. Atau jika keberatan, HP-nya bisa diambil dulu. Terima kasih.
 
 # Templat: Sedang dikerjakan
 Halo {sapaan}, HP-nya sedang kami kerjakan.
