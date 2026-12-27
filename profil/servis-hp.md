@@ -96,7 +96,7 @@ Halo Kak, HP-nya sudah kami cek, tetapi penyebab pastinya belum ditemukan.
 Kemungkinannya masalah ada di bagian: {2}.
 Namun perlu kami informasikan bahwa tidakan ini beresiko: {4}.
 jika masih mau dilanjutkan kemungkinan biayanya kisaran {3}.
-?5=Minta izin cek lanjut: jika masih mau dilanjutkan kami akan usahakan dalam beberapa hari maksimal1 minggu.
+?5=Minta izin cek lanjut: kami akan usahakan dalam beberapa hari maksimal1 minggu.
 ?5=Bisa diambil dulu: Namun jika sudah mendesak karena hpnya mau segera dipakai, saya sarankan dicancel gak masalah. dan gak dikenakan biaya.
 
 # Templat: Sedang dikerjakan
